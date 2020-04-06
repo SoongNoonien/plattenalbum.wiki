@@ -28,3 +28,11 @@ A simple Left click will immediately play the selected song. A Middle click remo
 
 ### Progress Bar
 You can move the slider around until you find the right position, when the mouse button is released the current song will be seeked to the selected position. By clicking on the time labels aside the progress bar the song gets seeked in 10sec interval. A Left click will move the slider closer to the clicked label. A right click will move the slider away from the clicked label.
+
+### Hot Keys
+- Space: Play/Pause
+- +: Next title
+- -: Previous title
+- /: Seek -10sec
+- *: Seek +10sec
+- ESC: Triggers Back Button
