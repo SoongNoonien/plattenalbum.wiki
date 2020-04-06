@@ -31,6 +31,12 @@ A single left click plays immediately the selected song. A middle click removes 
 ### Progress Bar
 Move the slider back and forth to find the desired position. Check the time indicators for guidance. Release the mouse button to play at the selected position. Click on the time indicators next to the progress bar to jump backward/forward 10sec. A left click moves the slider closer to the clicked indicator. A right click moves the slider away from the clicked indicator.
 
+### Main Album Cover
+The main cover imitates the left click, right click and middle click functionalities of the album list.
+
+### Lyrics Button
+This is a toggle button. Press to open the lyrics window. Press again to close.
+
 ### Hot Keys
 - Space: Play/Pause
 - +: Next title
