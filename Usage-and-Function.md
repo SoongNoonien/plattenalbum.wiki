@@ -24,4 +24,7 @@ Left click ('p' key), Middle click ('a' key) and Double click ('enter') will hav
 An Album dialog displays all songs of a specific album in a list. The list of songs behaves exactly as the list of results in the Search window. (clicks and key presses) The 'Add' button on the bottom of the window will just append the whole album to the playlist. The 'Play' button does exactly the same as double clicking on the displayed album. The 'Open' button behaves like a Left click on the displayed album.
 
 ### Playlist
+A simple Left click will immediately play the selected song. A Middle click removes the song from the playlist. Pressing 'del' will remove the current selected song. To select a song without playing, just use the arrow keys or the right mouse button.
 
+### Progress Bar
+You can move the slider around until you find the right position, when the mouse button is released the current song will be seeked to the selected position. By clicking on the time labels aside the progress bar the song gets seeked in 10sec interval. A Left click will move the slider closer to the clicked label. A right click will move the slider away from the clicked label.
