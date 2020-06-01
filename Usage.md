@@ -1,4 +1,4 @@
-mpdevil is created to be easy to use with as little mouse clicks as possible. But it is also fully controllable with the keyboard.
+mpdevil is created to be easy to use with as little mouse clicks as possible.
 
 ### Back Button
 Resets the 'Artist' and 'Album' list to show the album of the current playing title.
