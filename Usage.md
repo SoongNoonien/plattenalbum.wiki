@@ -10,7 +10,7 @@ This is a toggle button. Press to open the search window. Press again to close.
 Enter a search request and find matches from any tag in the library. 
 Click left on a song to append it after the currently playing song and clear the playlist from all other songs (alternatively press 'p' on the keyboard).
 Click middle to append the song at the end of the playlist (alternatively press 'a' on the keyboard). 
-Double left click to clear the entire playlist and only play the selected song (alternatively press 'enter').
+Double left click to clear the entire playlist and only play the selected song (alternatively press 'enter'). The 'Add' button appends all results to the playlist. The 'Play' button clears the playlist and plays the displayed results. The 'Open' button appends them after the currently playing song and clears the playlist from all other songs. (If 'Play selected albums and titles immediately' is selected the 'Open' button will become an alias to 'Play')
 
 ### Genre Filter
 Select any other than 'all genres' to show only artists and albums matching the specified genre.
@@ -23,7 +23,7 @@ Just start typing to open an interactive search. Artists matching the search str
 Left click ('p' key), Middle click ('a' key) and Double click ('enter') do the same as in the search window, except that they operate on whole albums instead of single songs. Right click opens the album dialog (alternatively press 'menu' key).
 
 ### Album Dialog
-Click right on an album to display all it's songs in a list. This list behaves exactly as a list of results in the search window (clicks and key presses). The 'Add' button appends the whole album to the playlist. The 'Play' button clears the playlist and plays the displayed album. The 'Open' button appends it after the currently playing song and clears the playlist from all other songs.
+Click right on an album to display all it's songs in a list. This list behaves exactly as a list of results in the search window (mouse clicks, key presses and buttons).
 
 ### Playlist
 A single left click plays immediately the selected song. A middle click removes the song from the playlist. Pressing 'del' removes the currently selected song. To select a song without playing, just use the arrow keys or the right mouse button.
