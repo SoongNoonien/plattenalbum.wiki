@@ -38,9 +38,12 @@ The main cover imitates the left click, right click and middle click functionali
 This is a toggle button. Press to open the lyrics window. Press again to close.
 
 ### Hot Keys
-- Space: Play/Pause
+- space: Play/Pause
 - +: Next title
 - -: Previous title
 - /: Seek -10sec
 - *: Seek +10sec
-- ESC: Triggers Back Button
+- ESC: Trigger back button
+- F1: Open help
+- F5: Update database
+- ctrl + l: Open lyrics
