@@ -9,7 +9,7 @@ This is a toggle button. Press to open the search window. Press again to close.
 ### Search Window
 Enter a search request and find matches from any tag in the library. 
 Click left on a song to append it after the currently playing song and clear the playlist from all other songs (alternatively press 'p' on the keyboard).
-Click middle to append the song at the end of the playlist (alternatively press 'a' on the keyboard). 
+Click middle to append the song at the end of the playlist (alternatively press 'a' on the keyboard). Click right to show metadata (alternatively press 'menu' key).
 Double left click to clear the entire playlist and only play the selected song (alternatively press 'enter'). The 'Add' button appends all results to the playlist. The 'Play' button clears the playlist and plays the displayed results. The 'Open' button appends them after the currently playing song and clears the playlist from all other songs. (If 'Play selected albums and titles immediately' is selected the 'Open' button will become an alias to 'Play')
 
 ### Genre Filter
@@ -26,7 +26,7 @@ Left click ('p' key), Middle click ('a' key) and Double click ('enter') do the s
 Click right on an album to display all it's songs in a list. This list behaves exactly as a list of results in the search window (mouse clicks, key presses and buttons).
 
 ### Playlist
-A single left click plays immediately the selected song. A middle click removes the song from the playlist. Pressing 'del' removes the currently selected song. To select a song without playing, just use the arrow keys or the right mouse button.
+Click left to play a song immediately. Click middle to remove a song from the playlist (alternatively press 'del'). Click right to show metadata (alternatively press 'menu' key). To select a song without playing, just use the arrow keys or ctrl + left mouse button.
 
 ### Progress Bar
 Move the slider back and forth to find the desired position. Check the time indicators for guidance. Release the mouse button to play at the selected position. Click on the time indicators next to the progress bar to jump backward/forward 10sec. A left click moves the slider closer to the clicked indicator. A right click moves the slider away from the clicked indicator.
