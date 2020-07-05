@@ -1,5 +1,6 @@
 mpdevil is created to be easy to use with as little mouse clicks as possible.
 
+# Main Window
 ### Back Button
 Resets the 'Artist' and 'Album' list to show the album of the current playing title.
 
@@ -37,7 +38,11 @@ The main cover imitates the left click, right click and middle click functionali
 ### Lyrics Button
 This is a toggle button. Press to open the lyrics window. Press again to close.
 
-### Hot Keys
+# Settings
+### Profiles
+The 'music lib' is only used to load covers. Covers have to be in the same sub directory of the corresponding track. Covers that match this regex `^\.?(album|cover|folder|front).*\.(gif|jpeg|jpg|png)$` get recognized.
+
+## General Hot Keys
 - space: Play/Pause
 - +: Next title
 - -: Previous title
