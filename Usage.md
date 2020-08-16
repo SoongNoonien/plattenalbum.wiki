@@ -11,7 +11,8 @@ This is a toggle button. Press to open the search window. Press again to close.
 Enter a search request and find matches from any tag in the library. 
 Click left on a song to append it after the currently playing song and clear the playlist from all other songs (alternatively press 'p' on the keyboard).
 Click middle to append the song at the end of the playlist (alternatively press 'a' on the keyboard). Click right to show metadata (alternatively press 'menu' key).
-Double left click to clear the entire playlist and only play the selected song (alternatively press 'enter'). The 'Add' button appends all results to the playlist. The 'Play' button clears the playlist and plays the displayed results. The 'Open' button appends them after the currently playing song and clears the playlist from all other songs. (If 'Play selected albums and titles immediately' is selected the 'Open' button will become an alias to 'Play')
+Double left click to clear the entire playlist and only play the selected song (alternatively press 'enter'). The 'Append' button adds all results to the playlist. The 'Play' button clears the playlist and plays the displayed results. The 'Enqueue' button appends them after the currently playing song and clears the playlist from all other songs.
+(If 'Play selected albums and titles immediately' is selected 'p' and left click will become an alias to 'enter' / double click)
 
 ### Genre Filter
 Select any other than 'all genres' to show only artists and albums matching the specified genre.
@@ -40,7 +41,7 @@ This is a toggle button. Press to open the lyrics window. Press again to close.
 
 # Settings
 ### Profiles
-The 'music lib' is only used to load covers. Covers have to be in the same sub directory of the corresponding track. Covers that match this regex `^\.?(album|cover|folder|front).*\.(gif|jpeg|jpg|png)$` get recognized.
+The 'music lib' is only used to load covers. Covers have to be in the same sub directory of the corresponding track. Covers that match this regex `^\.?(album|cover|folder|front).*\.(gif|jpeg|jpg|png)$` get recognized per default.
 
 ## General Hot Keys
 - space: Play/Pause
