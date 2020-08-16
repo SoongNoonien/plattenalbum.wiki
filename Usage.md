@@ -43,6 +43,9 @@ This is a toggle button. Press to open the lyrics window. Press again to close.
 ### Profiles
 The 'music lib' is only used to load covers. Covers have to be in the same sub directory of the corresponding track. Covers that match this regex `^\.?(album|cover|folder|front).*\.(gif|jpeg|jpg|png)$` get recognized per default.
 
+### Reset
+If you want to reset mpdevil's settings to default run: `gsettings reset-recursively org.mpdevil`
+
 ## General Hot Keys
 - space: Play/Pause
 - +: Next title
