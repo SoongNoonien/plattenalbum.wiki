@@ -36,12 +36,12 @@ Move the slider back and forth to find the desired position. Check the time indi
 ### Main Album Cover
 The main cover imitates the left click, right click and middle click functionalities of the album list.
 
+# Mini Player
+In mini player mode mpdevil will collapse to a smaller window. Only a small subset of the controls will be visible. Intended usage: See what is currently playing while doing something else with your computer.
+
 # Settings
 ### Profiles
 The 'music lib' is only used to load covers. Covers have to be in the same sub directory of the corresponding track. Covers that match this regex `^\.?(album|cover|folder|front).*\.(gif|jpeg|jpg|png)$` get recognized per default.
-
-# Mini Player
-In mini player mode mpdevil will collapse to a smaller window. Only a small subset of the controls will be visible. Intended usage: See what is currently playing while doing something else with your computer.
 
 ### Reset
 If you want to reset mpdevil's settings to default run: `gsettings reset-recursively org.mpdevil`
