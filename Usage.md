@@ -40,6 +40,9 @@ The main cover imitates the left click, right click and middle click functionali
 ### Profiles
 The 'music lib' is only used to load covers. Covers have to be in the same sub directory of the corresponding track. Covers that match this regex `^\.?(album|cover|folder|front).*\.(gif|jpeg|jpg|png)$` get recognized per default.
 
+# Mini Player
+In mini player mode mpdevil will collapse to a smaller window. Only a small subset of the controls will be visible. Intended usage: See what is currently playing while doing something else with your computer.
+
 ### Reset
 If you want to reset mpdevil's settings to default run: `gsettings reset-recursively org.mpdevil`
 
@@ -52,4 +55,7 @@ If you want to reset mpdevil's settings to default run: `gsettings reset-recursi
 - ESC: Trigger back button
 - F1: Open help
 - F5: Update database
-- ctrl + l: Open lyrics
+- ctrl + l: Toggle lyrics
+- ctrl + m: Toggle mini player
+- ctrl + f: Toggle search
+- ctrl + q: Quit player
