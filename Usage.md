@@ -28,7 +28,7 @@ Left click ('p' key), Middle click ('a' key) and Double click ('enter') do the s
 Click right on an album to display all it's songs in a list. This list behaves exactly as a list of results in the search window (mouse clicks, key presses and buttons).
 
 ### Playlist
-Click left to play a song immediately. Click middle to remove a song from the playlist (alternatively press 'del'). Click right to show metadata (alternatively press 'menu' key). To select a song without playing, just use the arrow keys or ctrl + left mouse button. If MPD is in single mode mpdevil wont scroll the playlist automatically. Use the back button in the bottom left corner of the playlist to do this manually if needed (this button will always work regardless in which mode MPD is).
+Click left to play a song immediately. Click middle to remove a song from the playlist (alternatively press 'del'). Click right to show metadata (alternatively press 'menu' key). Drag&Drop to reorder tracks. To select a song without playing, just use the arrow keys or ctrl + left mouse button. If MPD is in single mode mpdevil wont scroll the playlist automatically. Use the back button in the bottom left corner of the playlist to do this manually if needed (this button will always work regardless in which mode MPD is).
 
 ### Progress Bar
 Move the slider back and forth to find the desired position. Check the time indicators for guidance. Release the mouse button to play at the selected position. Click on the time indicators next to the progress bar to jump backward/forward 10sec. A left click moves the slider closer to the clicked indicator. A right click moves the slider away from the clicked indicator.
