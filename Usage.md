@@ -1,13 +1,10 @@
-mpdevil is created to be easy to use with as little mouse clicks as possible.
+Mpdevil is created to be easy to use with as little mouse clicks as possible.
 
 # Main Window
 ### Back Button
 Resets the 'Artist' and 'Album' list to show the album of the current playing title.
 
-### Search Button
-This is a toggle button. Press to open the search window. Press again to close.
-
-### Search Window
+### Search
 Enter a search request and find matches from any tag in the library. 
 Click left on a song to append it after the currently playing song and clear the playlist from all other songs (alternatively press 'p' on the keyboard).
 Click middle to append the song at the end of the playlist (alternatively press 'a' on the keyboard). Click right to show metadata (alternatively press 'menu' key).
@@ -24,7 +21,7 @@ Just start typing to open an interactive search. Artists matching the search str
 ### Album List
 Left click ('p' key), Middle click ('a' key) and Double click ('enter') do the same as in the search window, except that they operate on whole albums instead of single songs. Right click opens the album dialog (alternatively press 'menu' key).
 
-### Album Dialog
+### Album Popover
 Click right on an album to display all it's songs in a list. This list behaves exactly as a list of results in the search window (mouse clicks, key presses and buttons).
 
 ### Playlist
