@@ -19,7 +19,7 @@ Click on artists to show all their albums (alternatively press 'enter').
 Just start typing to open an interactive search. Artists matching the search string exactly from the beginning get selected. Press enter to confirm.
 
 ### Album List
-Left click ('p' key), Middle click ('a' key) and Double click ('enter') do the same as in the search window, except that they operate on whole albums instead of single songs. Right click opens the album dialog (alternatively press 'menu' key).
+Left click ('p' key), Middle click ('a' key) and Double click ('enter') do the same as in the search window, except that they operate on whole albums instead of single songs. Right click opens the album popover (alternatively press 'menu' key).
 
 ### Album Popover
 Click right on an album to display all it's songs in a list. This list behaves exactly as a list of results in the search window (mouse clicks, key presses and buttons).
