@@ -33,7 +33,7 @@ Click on the time indicators next to the progress bar to jump backward/forward 1
 Right click on the single mode button toggles single mode oneshot.
 
 ### Main Album Cover
-The main cover imitates all click functionalities of an album in the album list.
+The main cover imitates the left and right click functionalities of an album in the album list and it also acts as window handle.
 
 # Mini Player
 In mini player mode mpdevil will only show basic playback controls and the cover of the current track.
