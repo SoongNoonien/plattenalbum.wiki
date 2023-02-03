@@ -35,6 +35,9 @@ Right click on the single mode button toggles single mode oneshot.
 ### Main Album Cover
 The main cover acts as an additional window handle.
 
+### Lyrics Window
+Use ctrl++/ctrl+- or ctrl plus mouse wheel to zoom the text. To restore to default size press ctrl+0. This is inspired by the zoom in Firefox.
+
 # Mini Player
 In mini player mode mpdevil will only show basic playback controls and the cover of the current track.
 
