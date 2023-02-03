@@ -18,22 +18,22 @@ Select any other than 'all genres' to show only artists and albums matching the 
 Just start typing to open an interactive search. Artist names that begin with the search string will be selected.
 
 ### Album List
-Left click, Middle click and Double click do the same as in the search window, except that they operate on whole albums instead of single songs. Right click opens the album popover.
+Click on an album to reveal more detail in the Album View.
 
-### Album Popover
-Click right on an album to display all it's songs in a list. This list behaves exactly as a list of results in the search window (mouse clicks, key presses and buttons).
+### Album View
+This list behaves exactly as a list of results in the search window (mouse clicks, key presses and buttons).
 
 ### Playlist
 Click left to play a song immediately. Click middle to remove a song from the playlist. Click right to show metadata. Drag&Drop to reorder tracks. If MPD is in single mode mpdevil wont scroll the playlist automatically.
 
 ### Progress Bar
-Click on the time indicators next to the progress bar to jump backward/forward 10sec. A left click moves the slider closer to the clicked indicator. A right click moves the slider away from the clicked indicator.
+Click on the time indicators next to the progress bar to jump backward/forward 10sec. A left click moves the slider closer to the clicked indicator. A right click moves the slider away from the clicked indicator. Click right on any time indicator to add loop marks.
 
 ### Mode Switchers
 Right click on the single mode button toggles single mode oneshot.
 
 ### Main Album Cover
-The main cover imitates the left and right click functionalities of an album in the album list and it also acts as window handle.
+The main cover acts as an additional window handle.
 
 # Mini Player
 In mini player mode mpdevil will only show basic playback controls and the cover of the current track.
