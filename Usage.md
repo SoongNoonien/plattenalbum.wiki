@@ -1,6 +1,6 @@
 # Setup MPD
 
-To use Plattenalbum you need to setup [MPD](musicpd.org). If you haven't done that already, here is an example config for MPD which should be sufficient in most cases:
+To use Plattenalbum you need to setup MPD. If you haven't done that already, here is an example config for MPD which should be sufficient in most cases:
 
 ```
 db_file			"~/.mpd/database"
