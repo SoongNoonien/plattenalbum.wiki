@@ -1,3 +1,19 @@
+# Setup MPD
+
+To use Plattenalbum you need to setup [MPD](musicpd.org). If you haven't done that already, here is an example config for MPD which should be sufficient in most cases:
+
+```
+db_file			"~/.mpd/database"
+state_file		"~/.mpd/state"
+
+audio_output {
+	type		"pulse"
+	name		"Music"
+}
+```
+
+To run MPD save this file under `~/.mpd/mpd.conf` and execute `systemctl --user enable --now mpd.socket`. Plattenalbum should now be able to connect to MPD without any additional configuration.
+
 # Main Window
 
 The main part of Plattenalbum is the browser where you can browse your music hierarchically by artists and albums.
