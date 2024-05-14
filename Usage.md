@@ -1,6 +1,6 @@
 # Setup MPD
 
-To use Plattenalbum you need to set up an instance of the [Music Player Daemon](musicpd.org). If you haven't done that already, here is an example config for MPD which should be sufficient in most cases:
+To use Plattenalbum you need to set up an instance of the [Music Player Daemon](musicpd.org). First you need to install MPD on your system. For example you can install the respective package provided by your distribution. Now you need to configure MPD. Here is an example config which should be sufficient in most cases:
 
 ```
 db_file			"~/.mpd/database"
