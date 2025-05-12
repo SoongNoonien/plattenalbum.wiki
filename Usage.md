@@ -25,18 +25,12 @@ Click on an album in the browser to open the album view. To play or append the w
 Simply type to search for artists and songs. Clicking on results takes you to that item in the browser.
 
 ### Playlist
-Click left to play a song immediately. Click middle to remove a song from the playlist. Click right to open a context menu. Drag&Drop to reorder tracks.
-
-### Progress Bar
-Click on the time indicators next to the progress bar to add loop marks.
+Click left to play a song immediately. Click middle to remove a song from the playlist. Click right to open a context menu. Drag&Drop to reorder tracks. A middle click on the currently playing song removes all songs but this song.
 
 ### Main Album Cover
 The main cover acts as an additional window handle.
 
 # Settings
-### Profiles
-The 'music lib' is only used to load covers. Covers have to be in the same sub directory of the corresponding track. Covers that match this regex `^\.?(album|cover|folder|front).*\.(gif|jpeg|jpg|png)$` get recognized per default.
 
-### Reset
-If you want to reset the settings to default run: `gsettings reset-recursively de.wagnermartin.Plattenalbum`
+If you want to reset all settings to default run: `gsettings reset-recursively de.wagnermartin.Plattenalbum`
 
