@@ -22,7 +22,7 @@ The main part of Plattenalbum is the browser where you can browse your music hie
 Click on an album in the browser to open the album view. To play or append the whole album use the buttons at the top. Click left on a song to play it immediately. Click middle on a song to append it to the playlist. Click right on a song to open a context menu. Drag a song to the playlist to enqueue it at an arbitrary location.
 
 ### Search
-Simply type to search for artists and songs. Clicking on results takes you to that item in the browser.
+Clicking on artists or albums takes you to that item in the browser. Songs behave like in the album view.
 
 ### Playlist
 Click left to play a song immediately. Click middle to remove a song from the playlist. Click right to open a context menu. Drag&Drop to reorder tracks. A middle click on the currently playing song removes all songs but this song.
